@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Municip'All - La solution pour vos communes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="loader-icon">🏛️</span>
+                <span class="loader-text">Municip'All</span>
+            </div>
+            <div class="loader-progress">
+                <div class="loader-bar"></div>
+            </div>
+            <p class="loader-message">Chargement...</p>
+        </div>
+    </div>
+
+    <!-- Cursor personnalisé -->
+    <div class="custom-cursor" id="customCursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🏛️</span>
+                <span class="logo-text">Municip'All</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+                <li><a href="#avantages">Avantages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="animated-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>✨ Solution innovante pour les communes</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Et si chaque habitant devenait</span>
+                <span class="title-line highlight-line">
+                    <span class="highlight">acteur de la vie de sa commune</span>
+                    <span class="highlight-underline"></span>
+                </span>
+                <span class="title-line">?</span>
+            </h1>
+            <p class="hero-subtitle">
+                Simplifiez et fluidifiez la communication entre votre mairie et vos citoyens avec <strong>Municip'All</strong>
+            </p>
+            <div class="hero-buttons">
+                <a href="#fonctionnalites" class="btn btn-primary">
+                    <span>Découvrir la solution</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">Demander une démo</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <h2 class="section-title">Les défis des petites communes</h2>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">🗑️</div>
+                    <h3>Dépôts sauvages</h3>
+                    <p>Gestion difficile des signalements de déchets</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">🔧</div>
+                    <h3>Mobilier urbain abîmé</h3>
+                    <p>Manque de visibilité sur les équipements à réparer</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">📞</div>
+                    <h3>Communication fragmentée</h3>
+                    <p>Difficultés à informer efficacement les citoyens</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">⏱️</div>
+                    <h3>Perte de temps</h3>
+                    <p>Interventions non optimisées pour les services municipaux</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="fonctionnalites" class="solution-section">
+        <div class="container">
+            <div class="solution-header">
+                <h2 class="section-title">La solution <span class="brand-name">Municip'All</span></h2>
+                <p class="section-description">
+                    Une application complète qui transforme la relation entre votre mairie et vos habitants
+                </p>
+            </div>
+
+            <!-- Signalements Section -->
+            <div class="feature-block">
+                <div class="feature-content">
+                    <div class="feature-text">
+                        <h3>Signalements citoyens simplifiés</h3>
+                        <p>Vos habitants peuvent signaler facilement les incivilités et problèmes dans l'espace public :</p>
+                        <div class="signalements-menu">
+                            <button class="signalement-btn" id="signalementBtn">
+                                <span>Voir tous les types de signalements</span>
+                                <span class="arrow">▼</span>
+                            </button>
+                            <div class="signalements-dropdown" id="signalementsDropdown">
+                                <div class="dropdown-grid">
+                                    <div class="dropdown-item">🏷️ Tags et graffitis</div>
+                                    <div class="dropdown-item">🚨 Agressions</div>
+                                    <div class="dropdown-item">🗑️ Tas de déchets</div>
+                                    <div class="dropdown-item">🔨 Dégradations</div>
+                                    <div class="dropdown-item">🌳 Arbres et végétaux</div>
+                                    <div class="dropdown-item">🐾 Animaux errants</div>
+                                    <div class="dropdown-item">🚗 Véhicules abandonnés</div>
+                                    <div class="dropdown-item">🪑 Mobilier urbain</div>
+                                    <div class="dropdown-item">📦 Objets abandonnés</div>
+                                    <div class="dropdown-item">🛣️ Voirie et espace public</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-visual">
+                        <div class="phone-mockup">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                                <div class="app-preview">
+                                    <div class="app-header">
+                                        <div class="header-content">
+                                            <span class="header-back">←</span>
+                                            <span class="header-title">Nouveau signalement</span>
+                                            <span class="header-menu">⋯</span>
+                                        </div>
+                                    </div>
+                                    <div class="app-content">
+                                        <div class="signalement-category">
+                                            <div class="category-badge active" data-icon="🗑️" data-title="Déchets signalés">🗑️ Déchets</div>
+                                            <div class="category-badge" data-icon="🔨" data-title="Dégradation signalée">🔨 Dégradation</div>
+                                            <div class="category-badge" data-icon="🌳" data-title="Végétation à sécuriser">🌳 Végétation</div>
+        <div class="category-badge" data-icon="💡" data-title="Éclairage défectueux">💡 Éclairage</div>
+                                        </div>
+                                        <div class="signalement-map-preview">
+                                            <div class="map-container-small">
+                                                <div class="map-streets">
+                                                    <div class="street street-1"></div>
+                                                    <div class="street street-2"></div>
+                                                    <div class="street street-3"></div>
+                                                </div>
+                                                <div class="map-pin-small">📍</div>
+                                                <div class="map-buildings">
+                                                    <div class="building b1"></div>
+                                                    <div class="building b2"></div>
+                                                    <div class="building b3"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="signalement-details">
+                                            <div class="detail-item">
+                                                <span class="detail-label">📍 Localisation</span>
+                                                <span class="detail-value">Rue de la Mairie, 123</span>
+                                            </div>
+                                            <div class="detail-item">
+                                                <span class="detail-label">📅 Date</span>
+                                                <span class="detail-value">Aujourd'hui, 14:30</span>
+                                            </div>
+                                            <div class="detail-item">
+                                                <span class="detail-label">📸 Photo</span>
+                                                <div class="photo-preview">
+                                                    <div class="photo-placeholder">📷</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="signalement-actions">
+                                            <button class="action-btn primary">Envoyer le signalement</button>
+                                            <button class="action-btn secondary">Enregistrer brouillon</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Référencement Section -->
+            <div class="feature-block reverse">
+                <div class="feature-content">
+                    <div class="feature-visual">
+                        <div class="map-visual">
+                            <div class="real-map">
+                                <div class="map-grid">
+                                    <div class="map-tile"></div>
+                                    <div class="map-tile"></div>
+                                    <div class="map-tile"></div>
+                                    <div class="map-tile"></div>
+                                    <div class="map-tile"></div>
+                                    <div class="map-tile"></div>
+                                    <div class="map-tile"></div>
+                                    <div class="map-tile"></div>
+                                    <div class="map-tile"></div>
+                                </div>
+                                <div class="map-roads">
+                                    <div class="road road-horizontal road-1"></div>
+                                    <div class="road road-horizontal road-2"></div>
+                                    <div class="road road-vertical road-3"></div>
+                                    <div class="road road-vertical road-4"></div>
+                                </div>
+                                <div class="map-buildings-large">
+                                    <div class="building-large bl-1"></div>
+                                    <div class="building-large bl-2"></div>
+                                    <div class="building-large bl-3"></div>
+                                    <div class="building-large bl-4"></div>
+                                    <div class="building-large bl-5"></div>
+                                    <div class="building-large bl-6"></div>
+                                </div>
+                                <div class="map-markers">
+                                    <div class="marker marker-toilet" style="top: 20%; left: 25%;">
+                                        <div class="marker-icon">🚻</div>
+                                        <div class="marker-pulse"></div>
+                                    </div>
+                                    <div class="marker marker-water" style="top: 45%; left: 60%;">
+                                        <div class="marker-icon">💧</div>
+                                        <div class="marker-pulse"></div>
+                                    </div>
+                                    <div class="marker marker-recycle" style="top: 70%; left: 35%;">
+                                        <div class="marker-icon">♻️</div>
+                                        <div class="marker-pulse"></div>
+                                    </div>
+                                    <div class="marker marker-park" style="top: 55%; left: 75%;">
+                                        <div class="marker-icon">🌳</div>
+                                        <div class="marker-pulse"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="map-legend">
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #4CAF50;"></span>
+                                    <span>Toilettes publiques</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #2196F3;"></span>
+                                    <span>Points d'eau</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #FF9800;"></span>
+                                    <span>Zones de tri</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #10b981;"></span>
+                                    <span>Espaces verts</span>
+                                </div>
+                            </div>
+                            <div class="map-controls">
+                                <button class="map-btn" data-action="zoom-in">+</button>
+                                <button class="map-btn" data-action="zoom-out">−</button>
+                                <button class="map-btn" data-action="reset">📍</button>
+                            </div>
+                            <div class="map-zoom-indicator" id="mapZoomIndicator">Zoom 100%</div>
+                        </div>
+                    </div>
+                    <div class="feature-text">
+                        <h3>Référencement d'infrastructures</h3>
+                        <p>Mettez en valeur les équipements municipaux disponibles :</p>
+                        <ul class="feature-list">
+                            <li>🚻 Toilettes publiques</li>
+                            <li>💧 Points d'eau potable</li>
+                            <li>♻️ Zones de tri-sélectif et compost</li>
+                            <li>📚 Boîtes à livres</li>
+                            <li>🏃 Équipements sportifs</li>
+                            <li>🪑 Bancs et aires de jeux</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Back-Office Section -->
+            <div class="feature-block">
+                <div class="feature-content">
+                    <div class="feature-text">
+                        <h3>Back-Office intelligent</h3>
+                        <p>Des outils puissants pour optimiser la gestion de votre commune :</p>
+                        <div class="tools-grid">
+                            <div class="tool-card">
+                                <div class="tool-icon">🤖</div>
+                                <h4>Intelligence Artificielle</h4>
+                                <p>Analyse automatique des signalements</p>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-icon">🗺️</div>
+                                <h4>Optimisation des tournées</h4>
+                                <p>Planification intelligente des interventions</p>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-icon">📊</div>
+                                <h4>Statistiques avancées</h4>
+                                <p>Tableaux de bord et analyses détaillées</p>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-icon">👁️</div>
+                                <h4>Monitoring en temps réel</h4>
+                                <p>Cartographie des incivilités avec anonymisation</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-visual">
+                        <div class="dashboard-preview">
+                            <div class="dashboard-header">Tableau de bord</div>
+                            <div class="dashboard-stats">
+                                <div class="stat-item">
+                                    <div class="stat-value">127</div>
+                                    <div class="stat-label">Signalements</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">89%</div>
+                                    <div class="stat-label">Taux de résolution</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">2.3j</div>
+                                    <div class="stat-label">Délai moyen</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Communication Section -->
+            <div class="feature-block reverse">
+                <div class="feature-content">
+                    <div class="feature-visual">
+                        <div class="communication-visual">
+                            <div class="comm-card mairie">
+                                <div class="comm-icon">🏛️</div>
+                                <div class="comm-text">Mairie</div>
+                            </div>
+                            <div class="comm-arrow">⇄</div>
+                            <div class="comm-card citoyen">
+                                <div class="comm-icon">👥</div>
+                                <div class="comm-text">Citoyens</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-text">
+                        <h3>Amélioration de la communication</h3>
+                        <p>Renforcez le lien entre votre mairie et vos habitants :</p>
+                        <ul class="feature-list">
+                            <li>📢 Tableau d'affichage numérique pour les événements</li>
+                            <li>💬 Canal de remontée des suggestions citoyennes</li>
+                            <li>📰 Onglet actualités et financements (transparence budgétaire)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avantages Section -->
+    <section id="avantages" class="advantages-section">
+        <div class="container">
+            <h2 class="section-title">Les points forts de Municip'All</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">💬</div>
+                    <h3>Communication simplifiée</h3>
+                    <p>Un canal unique et efficace entre la mairie et les habitants</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">⚡</div>
+                    <h3>Interventions rapides</h3>
+                    <p>Signalements centralisés pour des réponses plus efficaces</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🗺️</div>
+                    <h3>Carte vivante</h3>
+                    <p>Valorisation du patrimoine communal et des équipements</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">📱</div>
+                    <h3>Espace d'information</h3>
+                    <p>Renforcement du lien social et de la vie de la commune</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Municip'All n'est pas qu'une application</h2>
+                <p>C'est un outil de proximité qui redonne la parole aux habitants, facilite le travail des élus et valorise tout ce qui rend une petite commune agréable à vivre.</p>
+                <div class="cta-tagline">
+                    <p>👉 Avec <strong>Municip'All</strong>, la commune devient plus propre, plus connectée et plus conviviale.</p>
+                </div>
+                <a href="#contact" class="btn btn-primary btn-large">Demander une démonstration</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Intéressé par Municip'All ?</h2>
+            <p class="section-description">Contactez-nous pour une démonstration personnalisée</p>
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label for="nom">Nom de la commune</label>
+                        <input type="text" id="nom" name="nom" placeholder="Ex: Commune de..." required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prenom">Prénom</label>
+                            <input type="text" id="prenom" name="prenom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="nom-contact">Nom</label>
+                            <input type="text" id="nom-contact" name="nom-contact" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telephone">Téléphone</label>
+                        <input type="tel" id="telephone" name="telephone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Dites-nous en plus sur vos besoins..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer la demande</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🏛️</span>
+                        <span class="logo-text">Municip'All</span>
+                    </div>
+                    <p>La solution pour améliorer la vie de vos communes</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+                        <li><a href="#avantages">Avantages</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Municip'All. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
